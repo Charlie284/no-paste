@@ -1,0 +1,7 @@
+node_modules/
+.corepack/
+.pnpm-store/
+build/
+dist/
+playwright-report/
+test-results/
